@@ -3,5 +3,5 @@
  <br>
  This is my first Git Repository
  <br>
- Author - Pranavi Patil
+ Author - Pranavi Patil(Kop)
  
